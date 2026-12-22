@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /*/l/
+Sitemap: https://ahsan-care.com/sitemap.xml
