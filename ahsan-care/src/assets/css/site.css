@@ -377,3 +377,5 @@ input:not([type=radio],[type=checkbox]),select,textarea{inline-size:100%;min-blo
   *,::before,::after{transition-duration:.01ms!important;animation:none!important}
   @view-transition{navigation:none}
 }
+
+@media(min-width:900px){.say h1{font-size:clamp(2.6rem,4.5vw,4.5rem)}}
